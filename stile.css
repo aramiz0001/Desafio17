@@ -1,0 +1,109 @@
+
+body {
+    background-color: #f3e5d8; 
+    font-family: 'Arial', sans-serif;
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px;
+    margin: 0;
+}
+
+
+.recipe-card {
+    background-color: white;
+    max-width: 700px; 
+    width: 100%;      
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.hero-image {
+    width: 100%;
+    display: block;
+}
+
+.content {
+    padding: 40px;
+}
+
+h1 {
+    font-family: 'Georgia', serif;
+    color: #312e2c;
+}
+
+h2 {
+    color: #854632; 
+    font-family: 'Georgia', serif;
+}
+
+.description {
+    color: #5f5751;
+    line-height: 1.5;
+}
+
+
+.prep-time {
+    background-color: #fff7fb;
+    padding: 20px;
+    border-radius: 12px;
+    margin: 20px 0;
+}
+
+.prep-time h3 {
+    color: #7b284f;
+    margin-top: 0;
+}
+
+
+ul, ol {
+    padding-left: 20px;
+    color: #5f5751;
+}
+
+li {
+    margin-bottom: 10px;
+    padding-left: 10px;
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid #e3e0d9;
+    margin: 30px 0;
+}
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+td {
+    padding: 12px 0;
+    border-bottom: 1px solid #e3e0d9;
+    color: #5f5751;
+}
+
+td:last-child {
+    color: #854632;
+    text-align: left;
+}
+
+tr:last-child td {
+    border-bottom: none;
+}
+
+
+@media (max-width: 480px) {
+    body {
+        padding: 0; 
+    }
+    
+    .recipe-card {
+        border-radius: 0; 
+    }
+
+    .content {
+        padding: 25px; 
+    }
+}
